@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AirSandboxBuildReloadHold">{}</component>
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="61ce0b1d-9f5c-455a-b703-adfb8e7cff6d" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ExternalProjectsData">
+    <projectState path="$PROJECT_DIR$">
+      <ProjectState />
+    </projectState>
+  </component>
+  <component name="ExternalProjectsManager">
+    <system id="GRADLE">
+      <state>
+        <task path="$PROJECT_DIR$">
+          <activation />
+        </task>
+        <projects_view>
+          <tree_state>
+            <expand>
+              <path>
+                <item name="" type="6a2764b6:ExternalProjectsStructure$RootNode" />
+                <item name="EducativeRecipeManagementApp" type="f1a62948:ProjectNode" />
+              </path>
+            </expand>
+            <select />
+          </tree_state>
+        </projects_view>
+      </state>
+    </system>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.2159268095612573E-211" />
+      <entry key="S2" value="2.9576745737197676E-53" />
+      <entry key="S5" value="1.9480041082892003E-21" />
+      <entry key="S10" value="1.0340399295812528E-10" />
+      <entry key="S30" value="0.001778864385729918" />
+      <entry key="S60" value="0.1184449090706579" />
+      <entry key="M2" value="0.9840028121767961" />
+      <entry key="M5" value="4.247492374574209" />
+      <entry key="M10" value="8.9915871379028" />
+      <entry key="M15" value="12.4118431971691" />
+      <entry key="M30" value="17.902730690312147" />
+      <entry key="H1" value="21.914940715846786" />
+      <entry key="H2" value="25.937964460958206" />
+      <entry key="H4" value="35.47390059504464" />
+      <entry key="D1" value="70.5362383558017" />
+      <entry key="W1" value="83.50210565797038" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000180296" />
+      <entry key="S60" value="1.000004268315459" />
+      <entry key="M2" value="1.0023056144675697" />
+      <entry key="M5" value="1.1526396516627648" />
+      <entry key="M10" value="1.7418637940841308" />
+      <entry key="M15" value="2.2867530405725143" />
+      <entry key="M30" value="3.256894121398579" />
+      <entry key="H1" value="4.0008274217928115" />
+      <entry key="H2" value="4.463516736183294" />
+      <entry key="H4" value="4.72182296920439" />
+      <entry key="D1" value="4.952192321580419" />
+      <entry key="W1" value="4.993134068604139" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.2288875046865042E-9" />
+      <entry key="MS500" value="0.016515906883771567" />
+      <entry key="S2" value="0.3584888120039568" />
+      <entry key="S5" value="0.6634225702985809" />
+      <entry key="S10" value="0.814507563158917" />
+      <entry key="S30" value="0.9355681193140524" />
+      <entry key="S60" value="1.0810295399109802" />
+      <entry key="M2" value="1.9530709129545507" />
+      <entry key="M5" value="5.366570047366969" />
+      <entry key="M10" value="10.703818788058227" />
+      <entry key="M15" value="14.67295924482606" />
+      <entry key="M30" value="21.14217063062983" />
+      <entry key="H1" value="25.90537589509012" />
+      <entry key="H2" value="30.39567221960956" />
+      <entry key="H4" value="40.192423666353655" />
+      <entry key="D1" value="75.48769746505904" />
+      <entry key="W1" value="88.495126044444" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NfyGMg6OGZwAfWHUoKcT2R2ysC" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.EducativeRecipeManagement.executor": "Run",
+    "Downloaded.Files.Path.Enabled": "true",
+    "Gradle.Build EducativeRecipeManagementApp.executor": "Run",
+    "Gradle.EducativeRecipeManagementTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.RecipeApplication.executor": "Run",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/llanh-mock/IdeaProjects/EducativeRecipeManagementApp",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2750958",
+    "settings.editor.selected.configurable": "configurable.group.tools"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/test/java/org" />
+      <recent name="$PROJECT_DIR$/src/test/java" />
+      <recent name="$PROJECT_DIR$" />
+      <recent name="$PROJECT_DIR$/recipe/src/main/java/org/manage/recipe" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="EducativeRecipeManagement" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="org.manage.recipe.EducativeRecipeManagement" />
+      <module name="EducativeRecipeManagementApp.main" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="org.manage.recipe.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <module name="EducativeRecipeManagementApp" />
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.EducativeRecipeManagement" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="61ce0b1d-9f5c-455a-b703-adfb8e7cff6d" name="Changes" comment="" />
+      <created>1797652319757</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797652319757</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
