@@ -25,7 +25,7 @@ We'll start by creating Spring Boot controllers for the home page and recipe for
   - Basic knowledge of Thymeleaf
 
 # Technologies
-  - Java
+  - Java (17)
   - Thymeleaf
   - Spring Boot
   - PostgreSQL (MySQL)
