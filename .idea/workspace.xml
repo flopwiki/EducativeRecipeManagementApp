@@ -40,66 +40,67 @@
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="Class" />
+        <option value="HTML File" />
       </list>
     </option>
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="1.2159268095612573E-211" />
-      <entry key="S2" value="2.9576745737197676E-53" />
-      <entry key="S5" value="1.9480041082892003E-21" />
-      <entry key="S10" value="1.0340399295812528E-10" />
-      <entry key="S30" value="0.001778864385729918" />
-      <entry key="S60" value="0.1184449090706579" />
-      <entry key="M2" value="0.9840028121767961" />
-      <entry key="M5" value="4.247492374574209" />
-      <entry key="M10" value="8.9915871379028" />
-      <entry key="M15" value="12.4118431971691" />
-      <entry key="M30" value="17.902730690312147" />
-      <entry key="H1" value="21.914940715846786" />
-      <entry key="H2" value="25.937964460958206" />
-      <entry key="H4" value="35.47390059504464" />
-      <entry key="D1" value="70.5362383558017" />
-      <entry key="W1" value="83.50210565797038" />
+      <entry key="MS100" value="1.5248583418115336" />
+      <entry key="MS500" value="1.8790997397348737" />
+      <entry key="S2" value="2.0965910922562494" />
+      <entry key="S5" value="3.1214322140189172" />
+      <entry key="S10" value="4.709083890259056" />
+      <entry key="S30" value="7.06331874464461" />
+      <entry key="S60" value="7.99098213615892" />
+      <entry key="M2" value="9.169399455045928" />
+      <entry key="M5" value="13.231604357587077" />
+      <entry key="M10" value="20.593158326848307" />
+      <entry key="M15" value="28.931874751842543" />
+      <entry key="M30" value="49.61747818134982" />
+      <entry key="H1" value="70.87824022286595" />
+      <entry key="H2" value="86.78664685847728" />
+      <entry key="H4" value="100.26735216928063" />
+      <entry key="D1" value="186.2744714167045" />
+      <entry key="W1" value="256.1887471046232" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000000000180296" />
-      <entry key="S60" value="1.000004268315459" />
-      <entry key="M2" value="1.0023056144675697" />
-      <entry key="M5" value="1.1526396516627648" />
-      <entry key="M10" value="1.7418637940841308" />
-      <entry key="M15" value="2.2867530405725143" />
-      <entry key="M30" value="3.256894121398579" />
-      <entry key="H1" value="4.0008274217928115" />
-      <entry key="H2" value="4.463516736183294" />
-      <entry key="H4" value="4.72182296920439" />
-      <entry key="D1" value="4.952192321580419" />
-      <entry key="W1" value="4.993134068604139" />
+      <entry key="MS100" value="2.914275237670592E-12" />
+      <entry key="MS500" value="0.004930672000437949" />
+      <entry key="S2" value="0.2649881958493204" />
+      <entry key="S5" value="0.587882606878813" />
+      <entry key="S10" value="0.7667350304236875" />
+      <entry key="S30" value="0.915268749590885" />
+      <entry key="S60" value="0.9575827197067545" />
+      <entry key="M2" value="1.0198660605816556" />
+      <entry key="M5" value="1.4891162809451428" />
+      <entry key="M10" value="3.000232530657918" />
+      <entry key="M15" value="4.924510124738772" />
+      <entry key="M30" value="9.625066821041601" />
+      <entry key="H1" value="14.298878492869088" />
+      <entry key="H2" value="17.753113348558887" />
+      <entry key="H4" value="20.87528790554051" />
+      <entry key="D1" value="33.7340071909139" />
+      <entry key="W1" value="40.54907277415006" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.2288875046865042E-9" />
-      <entry key="MS500" value="0.016515906883771567" />
-      <entry key="S2" value="0.3584888120039568" />
-      <entry key="S5" value="0.6634225702985809" />
-      <entry key="S10" value="0.814507563158917" />
-      <entry key="S30" value="0.9355681193140524" />
-      <entry key="S60" value="1.0810295399109802" />
-      <entry key="M2" value="1.9530709129545507" />
-      <entry key="M5" value="5.366570047366969" />
-      <entry key="M10" value="10.703818788058227" />
-      <entry key="M15" value="14.67295924482606" />
-      <entry key="M30" value="21.14217063062983" />
-      <entry key="H1" value="25.90537589509012" />
-      <entry key="H2" value="30.39567221960956" />
-      <entry key="H4" value="40.192423666353655" />
-      <entry key="D1" value="75.48769746505904" />
-      <entry key="W1" value="88.495126044444" />
+      <entry key="MS100" value="0.7314758493137461" />
+      <entry key="MS500" value="1.5863760611458646" />
+      <entry key="S2" value="2.162543131542561" />
+      <entry key="S5" value="3.5248221607327612" />
+      <entry key="S10" value="5.332854348046305" />
+      <entry key="S30" value="7.910184189842823" />
+      <entry key="S60" value="8.910335052644905" />
+      <entry key="M2" value="10.16545150944365" />
+      <entry key="M5" value="14.701521999522354" />
+      <entry key="M10" value="23.572908446212818" />
+      <entry key="M15" value="33.83375352604205" />
+      <entry key="M30" value="59.21956936120433" />
+      <entry key="H1" value="85.15945623876036" />
+      <entry key="H2" value="104.52858415371563" />
+      <entry key="H4" value="121.13607204540155" />
+      <entry key="D1" value="220.0065911468041" />
+      <entry key="W1" value="296.7374723812856" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -117,6 +118,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.EducativeRecipeManagement.executor": "Run",
+    "DefaultHtmlFileTemplate": "HTML File",
     "Downloaded.Files.Path.Enabled": "true",
     "Gradle.Build EducativeRecipeManagementApp.executor": "Run",
     "Gradle.EducativeRecipeManagementTest.executor": "Run",
@@ -144,6 +146,7 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources/static" />
       <recent name="$PROJECT_DIR$/src/test/java/org" />
       <recent name="$PROJECT_DIR$/src/test/java" />
       <recent name="$PROJECT_DIR$" />
