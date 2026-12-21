@@ -2,22 +2,23 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
-    <title>Index</title>
+    <title>Home</title>
+
+    <link rel="stylesheet" th:href="@{/css/site.css}">
 </head>
 <body>
-    <header>
+<div th:replace="~{fragments/nav :: nav('index')}"></div>
+<div th:replace="~{fragments/banner :: banner}"></div>
 
-    </header>
-    <p>
-        This is the index page..... Thymeleaf is working!
-    </p>
+<main>
+    <h1>Educative Recipe Management</h1>
+    <p>This is the index page... Thymeleaf is working!</p>
 
-    <div>
-        <p>Navigate to Home Page</p>
-        <a href="/home.html">Home</a>
-    </div>
-    <footer>
-        Developer Version
-    </footer>
+
+</main>
+
+<footer>
+    Developer Version
+</footer>
 </body>
 </html>

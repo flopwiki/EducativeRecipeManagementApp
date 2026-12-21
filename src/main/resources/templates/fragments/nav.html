@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<nav th:fragment="nav(active)">
+
+    <div>
+
+        <a th:href="@{/}"        th:classappend="${active == 'index'} ? 'active'">Home</a>
+        <a th:href="@{/home}"    th:classappend="${active == 'home'} ? 'active'">Dashboard</a>
+        <a th:href="@{/recipes}" th:classappend="${active == 'recipes'} ? 'active'">Recipes</a>
+        <a th:href="@{/users}"   th:classappend="${active == 'users'} ? 'active'">Users</a>
+        <a th:href="@{/about}"   th:classappend="${active == 'about'} ? 'active'">About</a>
+
+    </div>
+
+</nav>
+</body>
+</html>

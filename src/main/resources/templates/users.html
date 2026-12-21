@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Users</title>
+
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<div th:replace="~{fragments/nav :: nav('users')}"></div>
+<div th:replace="~{fragments/banner :: banner}"></div>
+
+<main>
+    <h1>Users</h1>
+    <div>
+        <a href="#">Admin</a>
+    </div>
+</main>
+</body>
+</html>

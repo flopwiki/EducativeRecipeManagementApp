@@ -3,8 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <title>Error Page</title>
+
+    <link rel="stylesheet" th:href="@{/css/site.css}">
 </head>
 <body>
-    <p>Error Page reached</p>
+   <h>Error Page</h>
+   <p th:text="${status} + ' ' + ${message} + ' ' + ${path}">${message} ${path}</p>
 </body>
 </html>

@@ -39,68 +39,68 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Class" />
         <option value="HTML File" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5248583418115336" />
-      <entry key="MS500" value="1.8790997397348737" />
-      <entry key="S2" value="2.0965910922562494" />
-      <entry key="S5" value="3.1214322140189172" />
-      <entry key="S10" value="4.709083890259056" />
-      <entry key="S30" value="7.06331874464461" />
-      <entry key="S60" value="7.99098213615892" />
-      <entry key="M2" value="9.169399455045928" />
-      <entry key="M5" value="13.231604357587077" />
-      <entry key="M10" value="20.593158326848307" />
-      <entry key="M15" value="28.931874751842543" />
-      <entry key="M30" value="49.61747818134982" />
-      <entry key="H1" value="70.87824022286595" />
-      <entry key="H2" value="86.78664685847728" />
-      <entry key="H4" value="100.26735216928063" />
-      <entry key="D1" value="186.2744714167045" />
-      <entry key="W1" value="256.1887471046232" />
+      <entry key="MS100" value="1.5471501954969604" />
+      <entry key="MS500" value="1.9844252727513667" />
+      <entry key="S2" value="3.178670624428309" />
+      <entry key="S5" value="4.584348447586883" />
+      <entry key="S10" value="5.535099326308343" />
+      <entry key="S30" value="6.4711641887401825" />
+      <entry key="S60" value="7.20053863302516" />
+      <entry key="M2" value="8.917995115279272" />
+      <entry key="M5" value="15.016895241790692" />
+      <entry key="M10" value="25.03916760593289" />
+      <entry key="M15" value="32.167310002873975" />
+      <entry key="M30" value="43.74558255406804" />
+      <entry key="H1" value="60.321406478054286" />
+      <entry key="H2" value="110.32429249068414" />
+      <entry key="H4" value="209.00123647257786" />
+      <entry key="D1" value="498.7134699459341" />
+      <entry key="W1" value="646.8797094377298" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.914275237670592E-12" />
-      <entry key="MS500" value="0.004930672000437949" />
-      <entry key="S2" value="0.2649881958493204" />
-      <entry key="S5" value="0.587882606878813" />
-      <entry key="S10" value="0.7667350304236875" />
-      <entry key="S30" value="0.915268749590885" />
-      <entry key="S60" value="0.9575827197067545" />
-      <entry key="M2" value="1.0198660605816556" />
-      <entry key="M5" value="1.4891162809451428" />
-      <entry key="M10" value="3.000232530657918" />
-      <entry key="M15" value="4.924510124738772" />
-      <entry key="M30" value="9.625066821041601" />
-      <entry key="H1" value="14.298878492869088" />
-      <entry key="H2" value="17.753113348558887" />
-      <entry key="H4" value="20.87528790554051" />
-      <entry key="D1" value="33.7340071909139" />
-      <entry key="W1" value="40.54907277415006" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="4.152901032256412E-116" />
+      <entry key="S5" value="1.3217462516946982E-46" />
+      <entry key="S10" value="2.4225810517847058E-23" />
+      <entry key="S30" value="1.2489228512644826E-7" />
+      <entry key="S60" value="0.0013060009464906264" />
+      <entry key="M2" value="0.1478396936622972" />
+      <entry key="M5" value="2.835853632919568" />
+      <entry key="M10" value="7.935799117212206" />
+      <entry key="M15" value="11.26543122951654" />
+      <entry key="M30" value="16.08254039534338" />
+      <entry key="H1" value="19.77354022021709" />
+      <entry key="H2" value="25.15241809440259" />
+      <entry key="H4" value="35.511538504423996" />
+      <entry key="D1" value="70.75988649149093" />
+      <entry key="W1" value="87.43340098238922" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7314758493137461" />
-      <entry key="MS500" value="1.5863760611458646" />
-      <entry key="S2" value="2.162543131542561" />
-      <entry key="S5" value="3.5248221607327612" />
-      <entry key="S10" value="5.332854348046305" />
-      <entry key="S30" value="7.910184189842823" />
-      <entry key="S60" value="8.910335052644905" />
-      <entry key="M2" value="10.16545150944365" />
-      <entry key="M5" value="14.701521999522354" />
-      <entry key="M10" value="23.572908446212818" />
-      <entry key="M15" value="33.83375352604205" />
-      <entry key="M30" value="59.21956936120433" />
-      <entry key="H1" value="85.15945623876036" />
-      <entry key="H2" value="104.52858415371563" />
-      <entry key="H4" value="121.13607204540155" />
-      <entry key="D1" value="220.0065911468041" />
-      <entry key="W1" value="296.7374723812856" />
+      <entry key="MS100" value="0.7624397660609363" />
+      <entry key="MS500" value="1.6752429527693402" />
+      <entry key="S2" value="3.010541901799037" />
+      <entry key="S5" value="4.47693575311551" />
+      <entry key="S10" value="5.468292182697264" />
+      <entry key="S30" value="6.444494410212709" />
+      <entry key="S60" value="7.185650922511167" />
+      <entry key="M2" value="9.052078780515894" />
+      <entry key="M5" value="17.825692554552862" />
+      <entry key="M10" value="32.9393568517248" />
+      <entry key="M15" value="43.39871135519004" />
+      <entry key="M30" value="59.80329127417463" />
+      <entry key="H1" value="80.07903249305872" />
+      <entry key="H2" value="135.4651710574748" />
+      <entry key="H4" value="244.50329339604352" />
+      <entry key="D1" value="569.4696679244656" />
+      <entry key="W1" value="734.3124231568863" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -115,42 +115,42 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.EducativeRecipeManagement.executor": "Run",
-    "DefaultHtmlFileTemplate": "HTML File",
-    "Downloaded.Files.Path.Enabled": "true",
-    "Gradle.Build EducativeRecipeManagementApp.executor": "Run",
-    "Gradle.EducativeRecipeManagementTest.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Repository.Attach.Annotations": "false",
-    "Repository.Attach.JavaDocs": "false",
-    "Repository.Attach.Sources": "false",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.RecipeApplication.executor": "Run",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/llanh-mock/IdeaProjects/EducativeRecipeManagementApp",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "project.structure.last.edited": "Modules",
-    "project.structure.proportion": "0.15",
-    "project.structure.side.proportion": "0.2750958",
-    "settings.editor.selected.configurable": "configurable.group.tools"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.EducativeRecipeManagement.executor&quot;: &quot;Run&quot;,
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;true&quot;,
+    &quot;Gradle.Build EducativeRecipeManagementApp.executor&quot;: &quot;Run&quot;,
+    &quot;Gradle.EducativeRecipeManagementTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.RecipeApplication.executor&quot;: &quot;Run&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/llanh-mock/IdeaProjects/EducativeRecipeManagementApp&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2750958&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;configurable.group.tools&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/src/main/resources" />
+      <recent name="$PROJECT_DIR$/src/main/java/org/manage/recipe" />
+      <recent name="$PROJECT_DIR$/src/main/resources/templates" />
       <recent name="$PROJECT_DIR$/src/main/resources/static" />
-      <recent name="$PROJECT_DIR$/src/test/java/org" />
-      <recent name="$PROJECT_DIR$/src/test/java" />
-      <recent name="$PROJECT_DIR$" />
-      <recent name="$PROJECT_DIR$/recipe/src/main/java/org/manage/recipe" />
+      <recent name="$PROJECT_DIR$/src/main/resources/templates/fragments" />
     </key>
   </component>
   <component name="RunManager">

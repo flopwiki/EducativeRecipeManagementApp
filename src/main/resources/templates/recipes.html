@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Recipes</title>
+
+    <link rel="stylesheet" th:href="@{/css/site.css}">
+</head>
+<body>
+<div th:replace="~{fragments/nav :: nav('recipes')}"></div>
+<div th:replace="~{fragments/banner :: banner}"></div>
+
+<main>
+    <h1>Recipes</h1>
+    <h2>Seafood Recipes</h2>
+
+        <ul>
+            <li th:each="recipe : ${recipes}" th:text="${recipe}">Recipe</li>
+        </ul>
+
+</main>
+</body>
+</html>
