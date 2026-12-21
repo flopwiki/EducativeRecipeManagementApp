@@ -2,23 +2,42 @@
 <html xmlns:th="http://www.thymeleaf.org">
 <head>
     <meta charset="UTF-8">
-    <title>Home</title>
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Educative Recipe Management</title>
     <link rel="stylesheet" th:href="@{/css/site.css}">
 </head>
 <body>
 <div th:replace="~{fragments/nav :: nav('index')}"></div>
 <div th:replace="~{fragments/banner :: banner}"></div>
 
-<main>
-    <h1>Educative Recipe Management</h1>
-    <p>This is the index page... Thymeleaf is working!</p>
+<section class="hero">
+    <h1>Recipe management that stays out of your way</h1>
+    <p>Collect, organize and share your recipes in one place.</p>
+    <div class="hero-buttons">
+        <a class="btn btn-primary" th:href="@{/recipes}">Browse Recipes</a>
+        <a class="btn btn-outline" th:href="@{/about}">Learn More</a>
+    </div>
+</section>
 
+<section class="features">
+    <div class="card">
+        <h3>Organize</h3>
+        <p>Keep every recipe sorted by category, ingredient or occasion.</p>
+    </div>
+    <div class="card">
+        <h3>Discover</h3>
+        <p>Find your next meal from seafood to desserts in a few clicks.</p>
+    </div>
+    <div class="card">
+        <h3>Share</h3>
+        <p>Manage users and share collections with friends and family.</p>
+        <a th:href="@{/users}">View users &rarr;</a>
+    </div>
+</section>
 
-</main>
-
-<footer>
-    Developer Version
-</footer>
+<section class="cta">
+    <h2>Ready to start cooking?</h2>
+    <a class="btn btn-primary" th:href="@{/home}">Open Dashboard</a>
+</section>
 </body>
 </html>
