@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+
+<div th:fragment="chat">
+    <p>AI assistant. Answers may be wrong.</p>
+    <input id="q" maxlength="1000"><button id="send" type="button">Ask</button>
+    <div id="a" style="white-space:pre-wrap"></div>
+    <script th:inline="javascript">
+        document.getElementById('send').onclick = async () => {
+            const out = document.getElementById('a');
+            out.textContent = '';
+            const headers = {'Content-Type': 'text/plain;charset=UTF-8'};
+            const h = /*[[${_csrf?.headerName}]]*/ null;
+            if (h) headers[h] = /*[[${_csrf?.token}]]*/ null;
+            const res = await fetch(/*[[@{/api/chat}]]*/ '/api/chat',
+                {method: 'POST', headers, body: document.getElementById('q').value});
+            if (!res.ok) { out.textContent = 'Sorry, something went wrong.'; return; }
+            const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
+            for (let r; !(r = await reader.read()).done;) out.textContent += r.value;
+        };
+    </script>
+</div>
+</html>
