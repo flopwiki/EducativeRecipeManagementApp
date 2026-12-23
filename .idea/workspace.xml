@@ -41,66 +41,67 @@
       <list>
         <option value="HTML File" />
         <option value="Class" />
+        <option value="AnnotationType" />
       </list>
     </option>
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0" />
-      <entry key="S5" value="1.0" />
-      <entry key="S10" value="1.0" />
-      <entry key="S30" value="1.0000038775119202" />
-      <entry key="S60" value="1.0040584594291497" />
-      <entry key="M2" value="1.1842889067843643" />
-      <entry key="M5" value="3.488126474294083" />
-      <entry key="M10" value="8.12799620876432" />
-      <entry key="M15" value="11.545917915465788" />
-      <entry key="M30" value="17.008310524320112" />
-      <entry key="H1" value="20.93137443777725" />
-      <entry key="H2" value="23.30349863284179" />
-      <entry key="H4" value="25.540974115977917" />
-      <entry key="D1" value="233.26947843102752" />
-      <entry key="W1" value="611.7424729963427" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="4.84907666604884E-248" />
+      <entry key="S2" value="2.4292388597136794E-62" />
+      <entry key="S5" value="4.1436815338221895E-25" />
+      <entry key="S10" value="1.2140898844298924E-12" />
+      <entry key="S30" value="2.837745591447485E-4" />
+      <entry key="S60" value="0.04064212966371699" />
+      <entry key="M2" value="0.6408048943540612" />
+      <entry key="M5" value="6.157005777428663" />
+      <entry key="M10" value="17.000273673321107" />
+      <entry key="M15" value="24.852198362245137" />
+      <entry key="M30" value="37.262270015422274" />
+      <entry key="H1" value="47.362056613062904" />
+      <entry key="H2" value="57.28460522308758" />
+      <entry key="H4" value="67.11483929973096" />
+      <entry key="D1" value="265.3289767372006" />
+      <entry key="W1" value="659.0797148602976" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="6.408070051270144E-231" />
-      <entry key="S5" value="8.369334008154867E-93" />
-      <entry key="S10" value="9.148406423063448E-47" />
-      <entry key="S30" value="4.505902776092686E-16" />
-      <entry key="S60" value="2.1227111852752548E-8" />
-      <entry key="M2" value="1.4569527052293957E-4" />
-      <entry key="M5" value="0.02919968602695802" />
-      <entry key="M10" value="0.17087915620975555" />
-      <entry key="M15" value="0.30793524116013093" />
-      <entry key="M30" value="0.5549191302884875" />
-      <entry key="H1" value="0.7449289487271022" />
-      <entry key="H2" value="0.8635219775861066" />
-      <entry key="H4" value="1.076865931316637" />
-      <entry key="D1" value="29.63316612221714" />
-      <entry key="W1" value="78.55855671019259" />
+      <entry key="MS100" value="1.0000000003808653" />
+      <entry key="MS500" value="1.0130663499986572" />
+      <entry key="S2" value="1.338094862704963" />
+      <entry key="S5" value="1.6480603167259782" />
+      <entry key="S10" value="1.8050219355562165" />
+      <entry key="S30" value="1.9303825650177489" />
+      <entry key="S60" value="1.9846773796336847" />
+      <entry key="M2" value="2.3868275219904533" />
+      <entry key="M5" value="6.219831756579837" />
+      <entry key="M10" value="12.856278802931765" />
+      <entry key="M15" value="17.286787957812347" />
+      <entry key="M30" value="23.901983162532442" />
+      <entry key="H1" value="28.454591471918686" />
+      <entry key="H2" value="31.275849040393204" />
+      <entry key="H4" value="33.0369973762033" />
+      <entry key="D1" value="60.2720550491234" />
+      <entry key="W1" value="111.29013944428682" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.16266773193024167" />
-      <entry key="MS500" value="0.695440985854994" />
-      <entry key="S2" value="0.9131982500119916" />
-      <entry key="S5" value="0.9643307782514333" />
-      <entry key="S10" value="0.9820034512421193" />
-      <entry key="S30" value="0.9939686621907965" />
-      <entry key="S60" value="1.0010253911519533" />
-      <entry key="M2" value="1.1826489018005755" />
-      <entry key="M5" value="3.5150874419824234" />
-      <entry key="M10" value="8.295941855220295" />
-      <entry key="M15" value="11.850924182732344" />
-      <entry key="M30" value="17.560949470232696" />
-      <entry key="H1" value="21.674861316581648" />
-      <entry key="H2" value="24.16620687067436" />
-      <entry key="H4" value="26.617366201055" />
-      <entry key="D1" value="262.90104764349377" />
-      <entry key="W1" value="690.3004008135409" />
+      <entry key="MS100" value="1.6172298324467769E-7" />
+      <entry key="MS500" value="0.04883453878632579" />
+      <entry key="S2" value="0.723549925007199" />
+      <entry key="S5" value="1.3202139719445745" />
+      <entry key="S10" value="1.6225591272966042" />
+      <entry key="S30" value="1.8651137835490956" />
+      <entry key="S60" value="1.991263629479825" />
+      <entry key="M2" value="3.002270941139832" />
+      <entry key="M5" value="12.328189014398838" />
+      <entry key="M10" value="29.798122638918457" />
+      <entry key="M15" value="42.08482255169105" />
+      <entry key="M30" value="61.12577907734987" />
+      <entry key="H1" value="75.79342684050336" />
+      <entry key="H2" value="88.54753390239212" />
+      <entry key="H4" value="100.14492926116053" />
+      <entry key="D1" value="325.59844598455095" />
+      <entry key="W1" value="770.369068969877" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -145,6 +146,9 @@
   }
 }</component>
   <component name="RecentsManager">
+    <key name="CreateClassDialog.RecentsKey">
+      <recent name="forms" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/main/resources/templates" />
       <recent name="$PROJECT_DIR$/src/main/resources/static/css" />

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>New recipe</title>
+    <link rel="stylesheet" th:href="@{/css/recipes.css}">
+</head>
+<body>
+<main class="card">
+    <h1>New recipe</h1>
+    <form th:action="@{/recipes}" th:object="${recipeForm}" method="post" novalidate>
+
+        <div class="field">
+            <label for="title">Title</label>
+            <input id="title" th:field="*{title}" th:errorclass="is-invalid">
+            <div class="error" th:if="${#fields.hasErrors('title')}" th:errors="*{title}"></div>
+        </div>
+
+        <div class="field">
+            <label for="description">Description <span class="hint">optional</span></label>
+            <textarea id="description" th:field="*{description}" rows="2"
+                      th:errorclass="is-invalid"></textarea>
+            <div class="error" th:if="${#fields.hasErrors('description')}" th:errors="*{description}"></div>
+        </div>
+
+        <div class="row">
+            <div class="field">
+                <label for="servings">Servings</label>
+                <input id="servings" type="number" th:field="*{servings}" th:errorclass="is-invalid">
+                <div class="error" th:if="${#fields.hasErrors('servings')}" th:errors="*{servings}"></div>
+            </div>
+            <div class="field">
+                <label for="prepMinutes">Prep (min)</label>
+                <input id="prepMinutes" type="number" th:field="*{prepMinutes}" th:errorclass="is-invalid">
+                <div class="error" th:if="${#fields.hasErrors('prepMinutes')}" th:errors="*{prepMinutes}"></div>
+            </div>
+            <div class="field">
+                <label for="cookMinutes">Cook (min)</label>
+                <input id="cookMinutes" type="number" th:field="*{cookMinutes}" th:errorclass="is-invalid">
+                <div class="error" th:if="${#fields.hasErrors('cookMinutes')}" th:errors="*{cookMinutes}"></div>
+            </div>
+        </div>
+
+        <div class="field">
+            <label for="ingredients">Ingredients <span class="hint">one per line</span></label>
+            <textarea id="ingredients" th:field="*{ingredients}" rows="6"
+                      th:errorclass="is-invalid"></textarea>
+            <div class="error" th:if="${#fields.hasErrors('ingredients')}" th:errors="*{ingredients}"></div>
+        </div>
+
+        <div class="field">
+            <label for="steps">Steps <span class="hint">one per line</span></label>
+            <textarea id="steps" th:field="*{steps}" rows="8"
+                      th:errorclass="is-invalid"></textarea>
+            <div class="error" th:if="${#fields.hasErrors('steps')}" th:errors="*{steps}"></div>
+        </div>
+
+        <button type="submit">Save recipe</button>
+    </form>
+</main>
+</body>
+</html>

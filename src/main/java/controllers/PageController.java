@@ -1,8 +1,11 @@
 package controllers;
 
+import forms.Recipe;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.ModelAttribute;
+import org.springframework.web.bind.annotation.PostMapping;
 
 @Controller
 public class PageController {
@@ -23,6 +26,10 @@ public class PageController {
         return "recipes";
     }
 
+    @PostMapping(path = "/recipes")
+    public String recipeForm(@ModelAttribute Recipe recipe, Model model ) {
+        return "recipe";
+    }
     @GetMapping({"/users", "/users.html"})
     public String users() {
         return "users";
